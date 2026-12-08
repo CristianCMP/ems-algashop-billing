@@ -2,6 +2,8 @@ TRUNCATE TABLE credit_card CASCADE;
 TRUNCATE TABLE payment_settings CASCADE;
 TRUNCATE TABLE invoice CASCADE;
 
+TRUNCATE TABLE pending_reply CASCADE;
+
 INSERT INTO credit_card (id, brand, created_at, customer_id, exp_month, exp_year, gateway_code, last_numbers)
 VALUES ('0199deda-9486-7d27-b40c-761f561a24d8', 'Visa', '2025-10-13 15:34:50.886', '6e148bd5-47f6-4022-b9da-07cfaa294f7a', 12, 2038, 'cc_gwjiqr7ct9rpuzmpzxld0pltmxt66mj0', '1022');
 INSERT INTO credit_card (id, brand, created_at, customer_id, exp_month, exp_year, gateway_code, last_numbers)
